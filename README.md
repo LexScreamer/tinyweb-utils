@@ -13,7 +13,7 @@ No frameworks. No build step. Each module is a single self-contained file you ca
 | `src/crc32.js` | `crc32` | Classic CRC32 for strings (UTF-8 bytes) |
 | `src/jwt-decode.js` | `decodeJwt` | Decode JWT parts + verify expiry client-side (no signature verification — it's client-side by definition) |
 | `src/url-utils.js` | `buildQuery`, `parseQuery`, `percentDecode` | Query-string helpers that don't confuse `+` with `%20` |
-| `src/stop-words.js` | `RU_STOP_WORDS`, `EN_STOP_WORDS` | Stop-word lists for text analysis (Snowball-inspired) |
+| `src/stop-words.js` | `RU_STOP_WORDS`, `EN_STOP_WORDS` | Core stop-word lists for text analysis |
 | `src/stop-words-extended.js` | `RU_STOP_WORDS_EXTENDED`, `EN_STOP_WORDS_EXTENDED` | Extended lists (300+ words) for SEO text analysis |
 
 ## Usage
