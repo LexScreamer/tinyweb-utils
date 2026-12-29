@@ -1,0 +1,29 @@
+{
+  "name": "tinyweb-utils",
+  "version": "1.0.0",
+  "description": "Zero-dependency vanilla JS/ESM utilities for the browser and Node: text counting (Cyrillic-aware), slugify with transliteration, CRC32, JWT decoding, URL helpers, stop-word lists, readability scoring, SEO spam analysis, phrase highlighting.",
+  "type": "module",
+  "main": "src/text-count.js",
+  "exports": {
+    ".": "./src/text-count.js",
+    "./text-count": "./src/text-count.js",
+    "./slugify": "./src/slugify.js",
+    "./crc32": "./src/crc32.js",
+    "./jwt-decode": "./src/jwt-decode.js",
+    "./url-utils": "./src/url-utils.js",
+    "./stop-words": "./src/stop-words.js",
+    "./stop-words-extended": "./src/stop-words-extended.js",
+    "./readability": "./src/readability.js",
+    "./seo-spam": "./src/seo-spam.js",
+    "./highlight-phrases": "./src/highlight-phrases.js",
+    "./sentence-flow": "./src/sentence-flow.js"
+  },
+  "keywords": [
+    "javascript", "esm", "zero-dependency", "cyrillic", "russian",
+    "text-analysis", "slugify", "transliteration", "crc32", "jwt",
+    "url", "stop-words", "readability", "flesch", "seo-spam",
+    "highlight", "n-grams", "browser", "node"
+  ],
+  "license": "MIT",
+  "sideEffects": false
+}
