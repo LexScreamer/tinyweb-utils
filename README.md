@@ -44,6 +44,14 @@ slugify('Щи да каша — пища наша');     // 'schi-da-kasha-pisch
 - **Cyrillic is a first-class citizen**: tokenization, stemming-aware stop-word filtering and transliteration are built in, not bolted on.
 - **One file, one job**: copy the file you need and move on.
 
+## Related guides (RU)
+
+Deep-dive guides behind these modules (Russian, on toolboxpro.ru):
+
+- [Водность текста: как проверить и снизить](https://toolboxpro.ru/blog/voda-v-tekste/) — water/filler analysis, the stop-word lists power this module
+- [Тошнота текста: академическая и классическая](https://toolboxpro.ru/blog/toshnota-teksta/) — spam/nausea metrics behind `seo-spam.js`
+- [Читаемость текста: как проверить и улучшить](https://toolboxpro.ru/blog/chitayemost-teksta/) — the Flesch/Oborneva formulas in `readability.js`
+
 ## Used by
 
 These functions power the text-analysis tools at [ToolBox Pro](https://toolboxpro.ru/) — a free catalog of 150+ browser-based utilities (no sign-up, files never leave your device).
